@@ -1,7 +1,7 @@
 import {TwingateApiClient} from './TwingateApiClient.mjs';
 import {accessSecretVersion} from "./utils.mjs";
 import dotenvPkg from 'dotenv';
-dotenvPkg.config();
+dotenvPkg.config({quiet: true});
 
 //todo: centralise all accessSecretVersion
 const applicationName = "Twingate-tg-group-profile-manager/0.0.1"

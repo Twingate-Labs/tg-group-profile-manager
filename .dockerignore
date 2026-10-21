@@ -1,10 +1,14 @@
+/.git/
+/.github/
 /.idea/
 /node_modules/
 /venv/
-/package-lock.json
 /tg policy management tool.iml
 /.env
 /.gitignore
+/tg-group-profile-manager.conf
 /Twingate Logo - Icon.png
 /README.md
 /manifest.yml
+/docs/
+/images/

@@ -9,7 +9,7 @@ import {SelfServeApproval} from "./profileFlows/SelfServeApproval.mjs";
 
 const {App} = boltPkg;
 const {subtype} = boltSubtype
-dotenvPkg.config();
+dotenvPkg.config({quiet: true});
 
 async function loadProfiles(app) {
     // fetching secret from google cloud

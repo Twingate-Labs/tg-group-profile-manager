@@ -1,6 +1,6 @@
 import {BaseProfile} from "./BaseProfile.mjs";
 import {SlackProfileManager} from "../SlackProfileManager.mjs";
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID } from 'node:crypto';
 
 
 
@@ -212,7 +212,7 @@ export class SelfServeApproval extends BaseProfile {
         if (userGroupNames.includes(this.approverGroup)){
             let msgOption = ""
             const request = {
-                requestId: uuidv4(),
+                requestId: randomUUID(),
                 requestedProfile: this.profileName,
                 requestedProfileType: this.profileType,
                 requesterTwingateId: tgUser.id,
@@ -285,7 +285,7 @@ export class SelfServeApproval extends BaseProfile {
             const approverSlackInfo = await client.users.lookupByEmail({email: approver.email})
 
             const request = {
-                requestId: uuidv4(),
+                requestId: randomUUID(),
                 requestedProfile: this.profileName,
                 requestedProfileType: this.profileType,
                 approverEmail: approver.email,

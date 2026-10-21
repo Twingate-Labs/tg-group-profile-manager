@@ -1,6 +1,5 @@
 import {SlackProfileManager} from "../SlackProfileManager.mjs";
 import {BaseProfile} from "./BaseProfile.mjs";
-import {v4 as uuidv4} from "uuid";
 
 export class OneOfProfile extends BaseProfile {
     constructor(app, profileConfig, index) {
