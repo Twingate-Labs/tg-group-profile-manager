@@ -4,6 +4,9 @@ on:
   push:
     tags:
       - v*.*.*
+    # Pre-merge test images, tagged with the branch name (does not move `latest`)
+    branches:
+      - security/**
 
 env:
   REGISTRY: ghcr.io
